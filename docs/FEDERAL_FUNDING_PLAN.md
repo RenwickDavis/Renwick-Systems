@@ -50,8 +50,8 @@ becomes its own entity, SAM -> SBA registry -> DSIP are repeated for it, and an 
 | # | Registration | State | Source read | What it needs from the owner | Lead time |
 |---|---|---|---|---|---|
 | 1 | **SAM.gov** (UEI + CAGE) | 2026-11-18: EIN obtained (sole proprietor, his name); the new entity's validation documents were SUBMITTED, FSD incident INC-GSAFSD21911087, review stated as 1.5-3.5 business days, after which FSD says how to complete validation. The earlier LLC attempt (INC-GSAFSD21875795) is superseded. Earlier row text: SUBMITTED 2026-11-09 by the owner (entity registration for the LLC, goal = contracts AND financial assistance = All Awards; a context statement given to the validators). Now in Entity Validation / IRS / CAGE processing; typical two to four weeks; watch the SAM email for a validation incident asking for the Ohio SoS certificate + a bank statement or utility bill. ACTIVE only when the entity card says so. | DoW 2027 SBIR BAA 2.1 ("verify the registration is active, and its representations and certifications are current"); seedfund.nsf.gov required-registrations | Log in at sam.gov; confirm status Active, entity record Public, NAICS list includes a software/AI code (541511/541512/541715 are the usual; the owner picks), renewal date. | Renewal yearly; a new registration is weeks. |
-| 2 | **SBA Company Registry** (SBC Control ID, sbir.gov) | 2026-11-18: his sbir.gov ACCOUNT works (reached Company Registration signed in); the registration itself is GATED on the UEI (first field, required). DSIP user account also signed in via Login.gov 2026-11-18; firm registration gated on the UEI too. | sbir.gov/faq/company-registry: "All applicants to the SBIR or STTR programs must register"; "required in addition to registration on SAM"; the ID is downloaded from the sbir.gov dashboard "MY DOCUMENT BOX". DoW BAA 2.2: "SBIR.gov enhanced identity verification requires additional processing time ... cannot be expedited and a valid SBC Control ID is required for proposal submission in DSIP." | Create an sbir.gov account (identity verification), enter the entity's UEI/EIN and ownership answers, download the Proof of Registration PDF. | Days; the identity verification is the slow step. Start now. |
-| 3 | **DSIP** (DoW SBIR/STTR Innovation Portal, dodsbirsttr.mil) | NOT DONE. | DoW 2027 SBIR BAA 2.3: individual account authenticated by Login.gov; "Registered SBCs will have a designated DSIP Firm Admin responsible for creating the Firm PIN ... and completing and maintaining the Firm-level forms, which must be completed before any proposals can be submitted"; "only accessible from within the United States". Support: DoDSBIRSupport@reisystems.com, 9-5 ET. | Login.gov account (his), DSIP account, register the firm (UEI, SBC Control ID), complete the Firm-level forms. | Account same day; firm forms an hour; do it before any topic opens. |
+| 2 | **SBA Company Registry** (SBC Control ID, sbir.gov) | **DONE 2026-11-23** (the owner registered; he holds the SBC Control ID and the Proof of Registration PDF). Earlier: 2026-11-18: his sbir.gov ACCOUNT works (reached Company Registration signed in); the registration itself is GATED on the UEI (first field, required). DSIP user account also signed in via Login.gov 2026-11-18; firm registration gated on the UEI too. | sbir.gov/faq/company-registry: "All applicants to the SBIR or STTR programs must register"; "required in addition to registration on SAM"; the ID is downloaded from the sbir.gov dashboard "MY DOCUMENT BOX". DoW BAA 2.2: "SBIR.gov enhanced identity verification requires additional processing time ... cannot be expedited and a valid SBC Control ID is required for proposal submission in DSIP." | Create an sbir.gov account (identity verification), enter the entity's UEI/EIN and ownership answers, download the Proof of Registration PDF. | Days; the identity verification is the slow step. Start now. |
+| 3 | **DSIP** (DoW SBIR/STTR Innovation Portal, dodsbirsttr.mil) | **DONE 2026-11-23**: firm registered (DSIP accepted the UEI before SAM was Active; Tax ID and CAGE are needed only before award), the owner is Firm Admin with his own Firm PIN, and all three firm forms read 100% (Firm Certifications, Audit Information, Company Commercialization Report). The SBC Control ID field takes only the 9 digits after "SBC_". | DoW 2027 SBIR BAA 2.3: individual account authenticated by Login.gov; "Registered SBCs will have a designated DSIP Firm Admin responsible for creating the Firm PIN ... and completing and maintaining the Firm-level forms, which must be completed before any proposals can be submitted"; "only accessible from within the United States". Support: DoDSBIRSupport@reisystems.com, 9-5 ET. | Login.gov account (his), DSIP account, register the firm (UEI, SBC Control ID), complete the Firm-level forms. | Account same day; firm forms an hour; do it before any topic opens. |
 | 4 | **NSF Research.gov** | NOT DONE. | seedfund.nsf.gov/how-to-submit/required-registrations: SAM first ("You must have completed your SAM registration before you can begin entering your proposal in Research.gov"), then Research.gov, then the SBA Company Registry; all free. | Research.gov organization + PI registration under the entity. | Days after SAM. Only needed if NSF is pursued (section 2). |
 | 5 | **SBA VetCert** (VOSB; SDVOSB only with a VA disability rating) | 2026-11-18: SBA VERIFIED HIS IDENTITY; application answers drafted (kept in his own files, not here: they hold his address). The application itself needs the UEI and the SAM bank account number to start (SBA KB "What do I need to get started?"), so it waits on SAM. VA validates veteran status by matching the application address to his VA.gov Residence address. | sba.gov veteran contracting assistance page: 51% owned and controlled by one or more veterans; small under a NAICS code in the SAM profile; apply at certifications.sba.gov ("Sign Up / Login" then "Get Certified!"); contacts certifications@sba.gov, 866-SBA-HELP. The SBA page states NO processing time; third-party figures range 12 to 90 days and are not relied on. | DD-214 (veteran status), ownership and control documents (operating agreement, EIN letter), the SAM record. If a VA disability rating exists, SDVOSB (sole-source and set-aside eligibility) instead of VOSB. | Weeks to months; it does not gate SBIR/STTR, it gates set-asides and VA Vets First. Start in parallel. |
 | 6 | **Login.gov** | Unknown. | DoW BAA 2.3 | One account for DSIP (and usable for SAM). | Minutes. |
@@ -377,6 +377,41 @@ citation check, and the measure a swap contrast (does the answer change when the
 2, 3 and 4 decide whether that shape is what the Navy means.
 
 ---
+
+### 5.5 What the Navy has already answered on DSIP (read 2026-11-23, signed in; public Q&A for DON27TZ02-NV012)
+
+Four question posts (11-11, 11-16, 11-18 x2) had answers; one (11-18: retrieval vs. LoRA, IRB, medical pilot) was
+pending. What they settle, in short:
+- **Phase I must include a working proof of concept**, not only a feasibility report: ingest, retrieve, generate grounded
+  answers, cite sources, on publicly releasable proxy data; plus the architecture, the hallucination-reduction approach
+  and a Phase II evaluation plan. This is the biggest change to the plan: something must be built by Jan 06.
+- **Data:** Distribution A only (NAVEDTRA curriculum documents, NAVPERS 18068 occupational standards, NRTC training
+  manuals, unrestricted PQS, MILPERSMAN and OPNAV/NETC instructions, synthetic learner data). No CUI in Phase I; no
+  government-furnished data should be assumed. Explain the path to CUI in Phase II.
+- **Models:** favor open-weight models; report the training and inference compute footprint; show graceful degradation
+  with smaller or quantized models; account for model provenance. Fine-tuning (including LoRA) plus RAG is allowed;
+  show what weight adaptation adds beyond retrieval alone, compared against a baseline commercial LLM on the same
+  held-out set (grounding and accuracy, Navy terminology, cost and time to add documents, compute footprint).
+- **Explainability floor:** citations with retrieval provenance (document, section, version, passage). Stronger:
+  calibrated confidence, flagging or declining when evidence is weak, audit logs of what was retrieved and why. Reasoning
+  traces are optional and never a substitute for source grounding.
+- **Metrics (offeror-defined):** unsupported-claim rate on an SME-built Q&A set (automatic faithfulness check plus SME
+  spot checks, including correct declines), citation precision and recall, retrieval precision and recall, answer
+  correctness against expert answers, and a baseline against a general-purpose LLM. Instructional value: a small SME or
+  proxy-user pre/post study (Kirkpatrick levels 1-2).
+- **Pilot:** offeror's choice, justified; medical and health-service training pipelines are explicitly in scope.
+- **Federated learning and zero-trust:** Phase II/III, but show the Phase I design does not rule them out.
+- **Transition:** no single host named; containerized, standards-based APIs, portable across IL5+ cloud, on-premises and
+  disconnected settings.
+- **Data rights:** separate background IP (pipelines, tooling, methods) from artifacts made from government data.
+
+How this fits what exists (section 5.1): computed facts, an independent check, a model that only words the result, and
+an empty answer instead of a guess map directly onto "grounded, cited, declines on weak evidence, audited". The new work
+is the proof of concept on Navy proxy documents.
+
+Posted 2026-11-23 (the owner's submit): one follow-up with the four open items from section 5.4 (competency mapping in
+Phase I, the research partner's share, commercial APIs for synthetic questions and baselines, CMMC timing). DSIP notes
+that administrative questions are not answered in topic Q&A.
 
 ## 6. The timeline that falls out
 
